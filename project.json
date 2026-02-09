@@ -1,0 +1,13 @@
+{
+  "name": "aether-weather",
+  "type": "static",
+  "main": "index.html",
+  "port": 8080,
+  "buildCommand": "",
+  "installCommand": "",
+  "startCommand": "npx serve -s . -l 8080",
+  "files": [
+    "index.html",
+    "project.json"
+  ]
+}
